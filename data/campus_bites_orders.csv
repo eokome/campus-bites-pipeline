@@ -1,0 +1,1133 @@
+order_id,order_date,order_time,customer_segment,order_value,cuisine_type,delivery_time_mins,promo_code_used,is_reorder
+1,7/1/25,13:03:14,Grad Student,28.61,Asian,31,No,Yes
+2,7/1/25,14:14:08,Off-Campus,17.36,Indian,20,Yes,Yes
+3,7/1/25,14:44:27,Off-Campus,16.44,Breakfast,33,No,Yes
+4,7/1/25,20:46:10,Grad Student,35.46,Breakfast,17,No,No
+5,7/2/25,17:05:59,Grad Student,27.12,Asian,25,No,No
+6,7/3/25,18:45:44,Greek Life,36.96,Pizza,35,No,No
+7,7/3/25,20:33:16,Grad Student,40.67,Pizza,27,No,No
+8,7/4/25,11:32:16,Greek Life,53.49,Pizza,35,Yes,Yes
+9,7/4/25,20:40:53,Dorm,12.14,Pizza,35,Yes,No
+10,7/5/25,16:33:35,Dorm,5.91,Indian,20,No,No
+11,7/6/25,17:55:40,Grad Student,24.01,Mediterranean,40,Yes,No
+12,7/6/25,19:25:35,Off-Campus,20.14,Burgers,25,No,No
+13,7/6/25,20:16:59,Greek Life,48.81,Asian,22,No,No
+14,7/7/25,13:01:35,Dorm,17.06,Asian,40,Yes,No
+15,7/7/25,18:27:11,Dorm,14.39,Breakfast,35,No,No
+16,7/8/25,11:42:41,Off-Campus,16.65,Mediterranean,36,Yes,No
+17,7/8/25,18:45:13,Dorm,19.23,Asian,33,No,Yes
+18,7/8/25,21:05:46,Dorm,13.3,Mediterranean,30,No,Yes
+19,7/9/25,13:06:24,Off-Campus,24.87,Burgers,20,No,No
+20,7/9/25,15:07:18,Grad Student,19.94,Indian,33,No,Yes
+21,7/10/25,20:20:25,Off-Campus,15.93,Burgers,22,No,Yes
+22,7/12/25,11:32:31,Grad Student,28.83,Pizza,31,No,No
+23,7/12/25,15:27:38,Off-Campus,20.47,Indian,30,Yes,Yes
+24,7/13/25,19:01:07,Off-Campus,20.79,Mexican,26,No,Yes
+25,7/14/25,17:43:41,Grad Student,30.17,Asian,30,No,No
+26,7/15/25,18:32:30,Dorm,18.1,Mediterranean,13,No,Yes
+27,7/15/25,20:35:00,Dorm,23.27,Mexican,41,Yes,Yes
+28,7/16/25,20:09:16,Dorm,19.76,Asian,39,No,Yes
+29,7/17/25,18:17:28,Off-Campus,21.63,Burgers,33,No,No
+30,7/17/25,21:03:32,Grad Student,30.93,Mediterranean,32,No,Yes
+31,7/17/25,21:23:27,Grad Student,36.36,Asian,34,No,No
+32,7/18/25,11:02:19,Grad Student,16.26,Breakfast,42,Yes,Yes
+33,7/18/25,13:36:30,Grad Student,27.35,Asian,38,Yes,No
+34,7/18/25,13:55:38,Grad Student,22.72,Mexican,32,No,Yes
+35,7/18/25,17:42:52,Grad Student,11.72,Pizza,25,No,Yes
+36,7/20/25,18:10:29,Off-Campus,7.03,Mexican,45,No,No
+37,7/20/25,18:43:19,Off-Campus,18.53,Pizza,35,Yes,No
+38,7/20/25,22:36:12,Greek Life,44.97,Burgers,28,Yes,Yes
+39,7/22/25,13:27:08,Grad Student,29.97,Asian,27,No,No
+40,7/22/25,13:56:55,Off-Campus,12.21,Pizza,35,No,No
+41,7/22/25,20:57:33,Dorm,11.76,Pizza,32,Yes,No
+42,7/23/25,18:18:13,Grad Student,36.03,Mexican,28,No,Yes
+43,7/24/25,19:18:38,Greek Life,48.69,Mediterranean,36,No,No
+44,7/25/25,11:51:20,Greek Life,42.39,Breakfast,32,No,No
+45,7/25/25,21:38:20,Grad Student,23.6,Asian,30,No,No
+46,7/26/25,12:01:11,Greek Life,45.09,Breakfast,24,No,No
+47,7/26/25,21:01:42,Dorm,16.4,Indian,36,No,Yes
+48,7/27/25,22:57:10,Grad Student,26.68,Asian,22,Yes,No
+49,7/28/25,19:51:02,Dorm,14.29,Breakfast,21,No,No
+50,7/29/25,10:26:34,Grad Student,26.86,Mediterranean,21,Yes,Yes
+51,7/29/25,12:14:11,Greek Life,52.17,Asian,20,No,No
+52,7/29/25,16:01:54,Grad Student,33.71,Mexican,24,No,Yes
+53,7/29/25,17:39:05,Dorm,9.79,Asian,35,No,Yes
+54,7/29/25,20:16:53,Dorm,15.78,Asian,31,No,Yes
+55,7/30/25,14:40:27,Dorm,15.65,Burgers,28,Yes,No
+56,8/1/25,13:53:55,Off-Campus,7.07,Breakfast,22,No,Yes
+57,8/3/25,18:06:44,Off-Campus,19.37,Mexican,16,Yes,No
+58,8/3/25,19:50:50,Greek Life,33.52,Breakfast,23,No,No
+59,8/3/25,20:58:44,Dorm,13.52,Pizza,37,No,Yes
+60,8/4/25,13:08:24,Grad Student,17.01,Salads,33,No,Yes
+61,8/4/25,13:22:36,Greek Life,40.71,Pizza,40,No,Yes
+62,8/4/25,18:29:44,Grad Student,26.74,Mediterranean,37,No,No
+63,8/4/25,20:00:46,Greek Life,60.98,Breakfast,41,Yes,No
+64,8/5/25,12:39:40,Dorm,8.9,Burgers,24,No,Yes
+65,8/5/25,21:53:31,Off-Campus,9.16,Burgers,19,No,Yes
+66,8/6/25,10:06:37,Off-Campus,22.27,Mexican,31,No,Yes
+67,8/8/25,12:38:38,Dorm,15.81,Asian,25,No,Yes
+68,8/8/25,17:11:16,Off-Campus,25.79,Mexican,34,No,No
+69,8/8/25,18:10:11,Grad Student,39.45,Mediterranean,37,Yes,No
+70,8/8/25,19:43:48,Off-Campus,16.67,Salads,20,No,No
+71,8/8/25,21:43:23,Grad Student,8.43,Asian,25,No,Yes
+72,8/9/25,15:21:59,Greek Life,48.22,Pizza,25,No,No
+73,8/10/25,14:37:23,Off-Campus,17.76,Burgers,27,No,Yes
+74,8/12/25,10:19:40,Grad Student,37.41,Mexican,27,No,No
+75,8/12/25,19:04:32,Off-Campus,17.52,Asian,29,No,Yes
+76,8/12/25,19:42:06,Dorm,17.52,Mexican,25,Yes,No
+77,8/14/25,10:35:21,Grad Student,22.4,Asian,36,Yes,No
+78,8/14/25,11:29:07,Dorm,13.44,Breakfast,27,Yes,No
+79,8/14/25,13:07:54,Grad Student,18.91,Mexican,18,No,Yes
+80,8/14/25,17:39:47,Greek Life,62.52,Mediterranean,37,Yes,Yes
+81,8/15/25,19:20:54,Off-Campus,18.33,Burgers,46,No,No
+82,8/15/25,20:16:42,Dorm,23.12,Breakfast,31,No,Yes
+83,8/16/25,10:15:29,Grad Student,20.47,Indian,28,No,No
+84,8/16/25,17:05:18,Off-Campus,19.36,Burgers,41,No,No
+85,8/17/25,20:32:14,Off-Campus,19.4,Salads,29,No,No
+86,8/18/25,11:20:16,Off-Campus,12.11,Asian,47,No,No
+87,8/18/25,11:26:28,Dorm,13.11,Pizza,23,Yes,Yes
+88,8/18/25,17:12:33,Off-Campus,12.57,Mexican,39,No,Yes
+89,8/18/25,22:33:32,Dorm,22.26,Burgers,23,No,No
+90,8/19/25,13:13:37,Dorm,16.93,Burgers,44,Yes,No
+91,8/20/25,17:54:21,Dorm,20.34,Burgers,19,No,No
+92,8/22/25,16:09:31,Grad Student,30.55,Breakfast,29,No,Yes
+93,8/22/25,17:31:54,Grad Student,23.32,Asian,37,Yes,Yes
+94,8/22/25,18:28:34,Grad Student,20.74,Salads,31,No,No
+95,8/23/25,12:14:54,Greek Life,46.57,Salads,28,No,No
+96,8/23/25,20:17:32,Dorm,10.32,Mexican,28,No,No
+97,8/23/25,22:10:44,Off-Campus,17.63,Burgers,32,Yes,Yes
+98,8/24/25,18:12:13,Dorm,14.74,Mexican,24,No,No
+99,8/24/25,21:29:04,Off-Campus,26.26,Indian,44,No,No
+100,8/25/25,10:02:48,Off-Campus,21.7,Salads,31,No,Yes
+101,8/25/25,13:41:28,Dorm,17.46,Mexican,28,No,No
+102,8/26/25,17:50:25,Greek Life,60.83,Asian,31,No,No
+103,8/27/25,11:23:11,Greek Life,39.93,Pizza,40,Yes,Yes
+104,8/27/25,19:06:43,Grad Student,27.16,Indian,32,No,No
+105,8/28/25,10:08:34,Dorm,14.99,Mexican,34,Yes,Yes
+106,8/28/25,14:42:13,Dorm,11.18,Pizza,23,No,Yes
+107,8/28/25,17:15:40,Off-Campus,16.35,Burgers,25,Yes,No
+108,8/28/25,17:25:31,Dorm,20.67,Pizza,34,Yes,No
+109,8/28/25,17:58:38,Dorm,14.74,Breakfast,17,No,Yes
+110,8/29/25,11:33:12,Off-Campus,24.85,Asian,36,No,No
+111,8/29/25,16:09:27,Grad Student,30.81,Mediterranean,38,No,No
+112,8/30/25,11:04:03,Off-Campus,20.16,Mediterranean,35,No,Yes
+113,8/30/25,13:31:07,Grad Student,36.71,Salads,32,No,Yes
+114,8/31/25,12:06:55,Dorm,18.67,Asian,30,No,No
+115,8/31/25,12:54:25,Grad Student,24.01,Mediterranean,31,No,No
+116,9/1/25,15:29:43,Dorm,14.09,Burgers,23,Yes,No
+117,9/1/25,19:41:19,Off-Campus,9.02,Mexican,31,Yes,Yes
+118,9/2/25,12:45:30,Off-Campus,24.93,Pizza,37,No,No
+119,9/2/25,16:21:04,Off-Campus,14.93,Asian,38,Yes,No
+120,9/2/25,18:23:35,Grad Student,25.34,Mexican,37,No,No
+121,9/2/25,18:28:39,Off-Campus,16.19,Asian,41,No,Yes
+122,9/2/25,20:35:33,Grad Student,30.48,Burgers,34,No,No
+123,9/3/25,12:44:04,Dorm,13.47,Indian,29,No,No
+124,9/3/25,15:42:22,Off-Campus,16.41,Burgers,21,Yes,Yes
+125,9/3/25,18:03:17,Greek Life,34.28,Pizza,37,Yes,No
+126,9/3/25,18:41:55,Grad Student,24.47,Mexican,34,No,No
+127,9/3/25,19:19:28,Dorm,11.21,Mexican,26,No,Yes
+128,9/4/25,13:25:33,Grad Student,39.46,Salads,37,Yes,No
+129,9/4/25,16:21:50,Dorm,15.76,Breakfast,32,No,No
+130,9/5/25,12:45:05,Off-Campus,14.92,Burgers,36,No,Yes
+131,9/5/25,16:35:06,Greek Life,40.34,Burgers,37,Yes,Yes
+132,9/5/25,18:00:16,Dorm,11.36,Burgers,35,No,No
+133,9/6/25,16:08:55,Grad Student,27,Indian,40,No,Yes
+134,9/6/25,16:46:41,Dorm,19.25,Indian,28,No,No
+135,9/7/25,10:46:48,Dorm,21.22,Burgers,38,No,No
+136,9/7/25,13:02:28,Dorm,9.27,Pizza,24,No,Yes
+137,9/7/25,14:08:32,Dorm,18.28,Breakfast,30,No,No
+138,9/7/25,15:10:46,Grad Student,21.78,Burgers,31,No,No
+139,9/8/25,12:14:19,Grad Student,28.45,Mediterranean,19,No,No
+140,9/8/25,20:33:33,Dorm,11.7,Breakfast,26,No,No
+141,9/9/25,13:09:48,Dorm,15.1,Breakfast,27,No,No
+142,9/9/25,18:03:42,Grad Student,31.41,Asian,34,No,No
+143,9/10/25,17:31:47,Off-Campus,15.62,Mexican,32,Yes,No
+144,9/10/25,19:23:39,Off-Campus,20.29,Asian,47,No,No
+145,9/10/25,20:18:34,Dorm,17.14,Pizza,30,Yes,Yes
+146,9/11/25,16:38:05,Dorm,16.94,Mediterranean,27,Yes,Yes
+147,9/11/25,20:22:55,Grad Student,21.09,Indian,20,No,No
+148,9/11/25,22:07:43,Dorm,16.65,Pizza,39,No,No
+149,9/12/25,13:02:27,Off-Campus,29.19,Indian,32,No,No
+150,9/12/25,13:13:09,Off-Campus,16.03,Pizza,26,No,Yes
+151,9/12/25,18:39:56,Grad Student,32.16,Breakfast,33,No,No
+152,9/12/25,19:15:07,Dorm,17.85,Asian,31,No,Yes
+153,9/12/25,19:29:28,Grad Student,33.53,Asian,32,No,No
+154,9/12/25,20:17:40,Greek Life,74.94,Pizza,28,No,Yes
+155,9/13/25,10:02:38,Grad Student,31.36,Asian,36,No,Yes
+156,9/13/25,10:16:47,Dorm,22.89,Burgers,31,No,No
+157,9/13/25,13:40:01,Grad Student,34.22,Asian,35,No,Yes
+158,9/13/25,19:19:16,Off-Campus,11.42,Asian,41,No,No
+159,9/13/25,22:15:55,Dorm,21.74,Breakfast,23,No,Yes
+160,9/14/25,12:01:20,Off-Campus,23.72,Asian,45,No,Yes
+161,9/14/25,12:11:48,Off-Campus,14.39,Burgers,29,No,Yes
+162,9/14/25,20:25:26,Greek Life,44.67,Burgers,24,Yes,No
+163,9/14/25,20:26:17,Grad Student,28.8,Asian,38,Yes,No
+164,9/15/25,20:13:21,Dorm,11.95,Mexican,26,No,No
+165,9/15/25,21:26:03,Dorm,11.53,Burgers,34,Yes,Yes
+166,9/15/25,22:34:22,Greek Life,35.16,Mediterranean,17,No,Yes
+167,9/16/25,11:05:27,Off-Campus,24.73,Salads,37,No,No
+168,9/16/25,11:09:04,Greek Life,40,Mexican,42,No,No
+169,9/16/25,15:21:43,Grad Student,32.61,Asian,35,No,No
+170,9/16/25,17:57:05,Off-Campus,21.46,Pizza,31,No,No
+171,9/16/25,21:23:43,Off-Campus,31.64,Asian,23,Yes,Yes
+172,9/17/25,11:08:45,Grad Student,23.05,Mexican,37,No,No
+173,9/17/25,17:14:25,Grad Student,29.34,Burgers,30,No,No
+174,9/17/25,17:35:29,Grad Student,24.2,Pizza,25,Yes,Yes
+175,9/17/25,19:04:58,Off-Campus,16.36,Mexican,29,No,No
+176,9/17/25,19:31:01,Dorm,18.8,Asian,34,Yes,No
+177,9/18/25,13:10:37,Dorm,17.43,Mexican,29,No,No
+178,9/18/25,13:36:15,Grad Student,25.86,Pizza,24,No,No
+179,9/19/25,11:05:02,Greek Life,65.54,Burgers,26,Yes,No
+180,9/19/25,11:27:32,Grad Student,29,Burgers,29,Yes,Yes
+181,9/19/25,12:54:35,Off-Campus,27.12,Mexican,28,No,Yes
+182,9/19/25,13:46:54,Dorm,24.17,Pizza,24,No,Yes
+183,9/19/25,19:55:40,Grad Student,23.96,Mexican,37,No,No
+184,9/20/25,11:25:23,Off-Campus,19.27,Indian,24,No,Yes
+185,9/20/25,18:03:28,Dorm,22.67,Burgers,39,No,No
+186,9/20/25,18:46:03,Off-Campus,15.35,Mexican,28,No,No
+187,9/20/25,20:37:35,Dorm,22.07,Pizza,27,No,No
+188,9/20/25,20:39:47,Dorm,18.32,Asian,22,No,No
+189,9/20/25,21:45:08,Grad Student,18.08,Breakfast,29,No,Yes
+190,9/20/25,22:05:37,Greek Life,32.18,Burgers,17,No,No
+191,9/21/25,11:04:45,Off-Campus,18.91,Burgers,22,Yes,Yes
+192,9/21/25,13:12:57,Dorm,15.69,Breakfast,24,No,Yes
+193,9/21/25,17:51:23,Dorm,10.8,Burgers,33,No,Yes
+194,9/22/25,11:09:54,Off-Campus,11.2,Pizza,22,Yes,No
+195,9/22/25,12:04:33,Dorm,7.39,Asian,27,Yes,No
+196,9/22/25,13:44:07,Dorm,16.76,Burgers,37,No,Yes
+197,9/22/25,18:38:24,Grad Student,29.5,Mediterranean,34,No,No
+198,9/22/25,20:13:55,Grad Student,31.96,Indian,27,Yes,Yes
+199,9/22/25,21:41:42,Off-Campus,13.8,Asian,33,Yes,Yes
+200,9/23/25,10:19:35,Dorm,9.3,Salads,39,No,No
+201,9/23/25,13:57:18,Dorm,16.94,Mexican,26,No,Yes
+202,9/23/25,19:32:14,Off-Campus,20.42,Pizza,33,No,Yes
+203,9/23/25,19:44:58,Off-Campus,21.34,Pizza,30,Yes,Yes
+204,9/23/25,19:51:05,Dorm,14.74,Mexican,27,No,No
+205,9/23/25,20:48:34,Grad Student,31.2,Salads,18,No,No
+206,9/24/25,10:30:58,Off-Campus,18.32,Burgers,40,No,No
+207,9/24/25,14:02:22,Off-Campus,9.22,Pizza,26,No,No
+208,9/24/25,22:35:31,Grad Student,33.16,Mediterranean,32,No,No
+209,9/25/25,12:07:03,Grad Student,27.73,Mediterranean,40,Yes,No
+210,9/25/25,13:54:40,Grad Student,37.46,Mexican,22,Yes,No
+211,9/27/25,17:11:17,Greek Life,42.98,Burgers,24,Yes,No
+212,9/27/25,18:20:41,Off-Campus,23,Mexican,34,Yes,No
+213,9/27/25,19:56:09,Off-Campus,24.04,Asian,29,Yes,No
+214,9/27/25,20:11:59,Greek Life,45.85,Burgers,16,Yes,Yes
+215,9/28/25,11:48:10,Greek Life,42.28,Pizza,45,No,No
+216,9/30/25,10:18:29,Off-Campus,24.25,Asian,29,No,No
+217,9/30/25,15:18:07,Grad Student,19.15,Indian,26,No,Yes
+218,9/30/25,19:08:06,Grad Student,20.04,Asian,24,No,No
+219,9/30/25,20:52:34,Dorm,13.79,Mexican,30,Yes,No
+220,9/30/25,22:30:41,Grad Student,32.63,Asian,47,No,No
+221,10/1/25,17:16:13,Off-Campus,19.71,Salads,31,No,No
+222,10/2/25,14:01:54,Dorm,13.8,Salads,33,No,No
+223,10/3/25,18:46:40,Grad Student,17.31,Mexican,30,Yes,Yes
+224,10/3/25,22:49:54,Greek Life,44.1,Asian,33,No,Yes
+225,10/4/25,11:44:00,Off-Campus,24.37,Mexican,45,No,No
+226,10/4/25,16:11:23,Dorm,12.71,Burgers,37,No,No
+227,10/5/25,11:35:51,Grad Student,36.86,Asian,24,No,Yes
+228,10/5/25,12:28:35,Dorm,10.66,Pizza,28,No,Yes
+229,10/5/25,15:46:56,Dorm,22.12,Burgers,40,No,No
+230,10/6/25,18:08:17,Grad Student,24.42,Pizza,38,No,Yes
+231,10/6/25,20:39:03,Dorm,22.36,Asian,17,Yes,Yes
+232,10/7/25,16:22:34,Dorm,13.91,Burgers,39,No,Yes
+233,10/7/25,18:37:14,Dorm,10.15,Pizza,29,No,Yes
+234,10/7/25,20:59:04,Dorm,13.23,Asian,39,No,No
+235,10/8/25,12:53:15,Greek Life,47.3,Mexican,20,No,Yes
+236,10/8/25,13:37:44,Off-Campus,13.35,Mexican,39,Yes,Yes
+237,10/9/25,11:43:59,Grad Student,25.34,Mediterranean,39,Yes,No
+238,10/9/25,12:10:49,Dorm,7.85,Mediterranean,33,No,Yes
+239,10/9/25,16:23:07,Off-Campus,7.23,Pizza,30,No,No
+240,10/11/25,20:49:20,Greek Life,55.42,Breakfast,31,No,Yes
+241,10/11/25,21:18:26,Off-Campus,16.4,Indian,32,No,No
+242,10/11/25,22:20:26,Off-Campus,27.58,Mediterranean,34,Yes,No
+243,10/12/25,10:20:50,Off-Campus,20.57,Pizza,34,No,No
+244,10/12/25,20:50:13,Off-Campus,13.41,Pizza,29,No,No
+245,10/13/25,12:23:07,Dorm,17.73,Breakfast,28,Yes,No
+246,10/13/25,12:29:36,Dorm,15.3,Burgers,41,No,Yes
+247,10/13/25,14:50:44,Grad Student,25.67,Breakfast,22,Yes,Yes
+248,10/13/25,18:22:01,Grad Student,21.18,Indian,31,Yes,No
+249,10/14/25,13:42:24,Greek Life,60.3,Salads,35,No,Yes
+250,10/14/25,20:05:40,Grad Student,17.57,Asian,28,No,No
+251,10/15/25,11:25:32,Grad Student,26.99,Indian,19,No,No
+252,10/17/25,22:34:02,Grad Student,28.67,Indian,24,No,No
+253,10/18/25,13:27:29,Grad Student,27.81,Burgers,37,No,Yes
+254,10/19/25,17:14:47,Dorm,13.65,Indian,30,Yes,No
+255,10/19/25,18:31:40,Off-Campus,7.09,Indian,26,Yes,Yes
+256,10/19/25,20:29:32,Dorm,11.62,Asian,36,No,Yes
+257,10/20/25,18:20:07,Dorm,15.16,Burgers,33,Yes,Yes
+258,10/20/25,20:37:07,Off-Campus,12.42,Mexican,41,No,No
+259,10/20/25,22:37:27,Dorm,9.62,Pizza,37,No,No
+260,10/21/25,11:31:24,Grad Student,33.26,Mediterranean,35,No,No
+261,10/21/25,13:09:00,Dorm,15.97,Pizza,38,No,No
+262,10/21/25,14:25:24,Greek Life,36.22,Mediterranean,36,No,Yes
+263,10/21/25,15:39:43,Off-Campus,14.73,Indian,32,Yes,Yes
+264,10/21/25,15:55:02,Off-Campus,13.6,Salads,32,No,No
+265,10/21/25,16:54:06,Greek Life,67.24,Burgers,20,No,No
+266,10/21/25,19:42:09,Grad Student,24.32,Pizza,18,No,No
+267,10/21/25,20:26:45,Grad Student,31.34,Pizza,23,Yes,No
+268,10/22/25,17:34:35,Greek Life,44.13,Mediterranean,31,No,Yes
+269,10/22/25,21:03:25,Dorm,9.9,Mediterranean,22,No,Yes
+270,10/23/25,11:14:24,Greek Life,64.4,Pizza,37,No,Yes
+271,10/23/25,12:11:25,Off-Campus,22.07,Mediterranean,29,No,No
+272,10/23/25,14:47:24,Dorm,14.13,Pizza,33,No,Yes
+273,10/23/25,18:06:58,Grad Student,30.27,Burgers,32,No,No
+274,10/24/25,18:12:21,Grad Student,28.14,Asian,39,No,No
+275,10/24/25,18:28:51,Dorm,13.22,Salads,40,No,Yes
+276,10/24/25,20:23:37,Off-Campus,35.21,Salads,26,No,No
+277,10/25/25,10:01:54,Off-Campus,23.85,Burgers,18,No,Yes
+278,10/25/25,13:22:10,Dorm,14.18,Breakfast,28,No,Yes
+279,10/25/25,16:41:47,Dorm,12.27,Salads,30,Yes,No
+280,10/25/25,19:34:52,Dorm,15.32,Burgers,18,Yes,Yes
+281,10/26/25,12:25:37,Dorm,9.33,Mexican,20,Yes,No
+282,10/27/25,14:41:43,Grad Student,32.37,Pizza,37,No,Yes
+283,10/27/25,19:28:21,Grad Student,15.18,Mediterranean,36,No,Yes
+284,10/28/25,11:05:59,Off-Campus,12.96,Mexican,33,No,No
+285,10/28/25,16:05:46,Grad Student,36.78,Mediterranean,28,No,No
+286,10/28/25,17:08:48,Dorm,17.24,Breakfast,15,No,Yes
+287,10/29/25,17:02:06,Off-Campus,11.32,Pizza,21,No,Yes
+288,10/30/25,20:55:53,Greek Life,35.6,Mediterranean,27,No,No
+289,10/30/25,21:33:02,Grad Student,28.46,Salads,28,Yes,Yes
+290,10/31/25,14:00:06,Off-Campus,17.67,Mexican,38,No,No
+291,10/31/25,18:31:17,Grad Student,24.47,Mexican,35,Yes,No
+292,10/31/25,18:56:41,Grad Student,22.43,Indian,44,Yes,Yes
+293,11/2/25,12:13:48,Dorm,15.87,Pizza,21,No,No
+294,11/2/25,12:58:51,Greek Life,54.3,Mexican,29,No,Yes
+295,11/2/25,18:21:46,Grad Student,24.57,Mediterranean,20,No,No
+296,11/3/25,20:37:06,Grad Student,23.8,Breakfast,35,No,Yes
+297,11/4/25,10:28:11,Off-Campus,20.87,Burgers,29,Yes,Yes
+298,11/4/25,18:23:31,Off-Campus,15.4,Indian,28,No,Yes
+299,11/5/25,11:37:32,Off-Campus,20.33,Mexican,36,Yes,No
+300,11/5/25,12:00:21,Grad Student,10.88,Pizza,33,No,No
+301,11/5/25,12:01:14,Off-Campus,11.13,Mediterranean,27,Yes,Yes
+302,11/5/25,12:07:02,Grad Student,29.11,Indian,29,No,No
+303,11/5/25,17:32:46,Off-Campus,14.99,Salads,26,No,No
+304,11/5/25,20:04:37,Dorm,10.62,Breakfast,27,Yes,Yes
+305,11/5/25,20:22:48,Greek Life,57.01,Breakfast,46,No,Yes
+306,11/6/25,10:57:21,Off-Campus,16,Burgers,26,No,Yes
+307,11/6/25,13:32:25,Grad Student,36,Indian,40,Yes,Yes
+308,11/6/25,15:52:45,Dorm,14.58,Indian,28,No,Yes
+309,11/6/25,17:03:14,Grad Student,25.87,Mexican,29,No,No
+310,11/6/25,17:14:16,Dorm,6.63,Mexican,19,No,Yes
+311,11/6/25,19:26:07,Dorm,5,Pizza,26,No,Yes
+312,11/6/25,20:39:17,Off-Campus,19.6,Salads,28,Yes,Yes
+313,11/7/25,11:43:04,Off-Campus,19.19,Mexican,34,No,Yes
+314,11/7/25,12:13:29,Off-Campus,19.47,Burgers,26,No,Yes
+315,11/7/25,20:33:19,Grad Student,14.9,Burgers,37,No,Yes
+316,11/8/25,11:51:50,Off-Campus,18.5,Salads,31,No,Yes
+317,11/8/25,13:05:58,Grad Student,34.03,Mexican,36,No,No
+318,11/8/25,17:24:50,Off-Campus,16.7,Salads,22,No,No
+319,11/8/25,19:10:40,Off-Campus,19.62,Mediterranean,28,No,No
+320,11/8/25,19:41:26,Dorm,6.03,Breakfast,29,No,No
+321,11/8/25,20:22:59,Off-Campus,23.14,Pizza,19,No,No
+322,11/9/25,11:57:54,Dorm,8.06,Burgers,29,No,Yes
+323,11/9/25,12:38:14,Dorm,23.07,Burgers,32,No,No
+324,11/9/25,13:04:22,Grad Student,26.86,Pizza,33,No,No
+325,11/9/25,14:18:43,Dorm,14.97,Mexican,43,Yes,No
+326,11/9/25,16:54:30,Greek Life,51.35,Salads,20,Yes,No
+327,11/10/25,11:03:25,Dorm,7.25,Pizza,24,No,Yes
+328,11/10/25,15:08:11,Dorm,13.55,Breakfast,13,No,No
+329,11/10/25,16:56:35,Grad Student,28.33,Burgers,33,Yes,No
+330,11/10/25,18:08:26,Greek Life,25.99,Mexican,21,No,No
+331,11/11/25,17:47:30,Greek Life,68.49,Pizza,23,No,Yes
+332,11/11/25,19:03:01,Off-Campus,22.68,Pizza,39,Yes,No
+333,11/11/25,22:58:55,Grad Student,37.84,Mediterranean,31,No,Yes
+334,11/12/25,12:29:54,Greek Life,48.94,Mediterranean,32,No,No
+335,11/12/25,17:37:37,Greek Life,44.78,Pizza,43,Yes,No
+336,11/12/25,17:43:19,Dorm,14.12,Pizza,51,No,No
+337,11/12/25,20:09:53,Dorm,19.39,Mexican,17,Yes,No
+338,11/13/25,14:29:28,Off-Campus,19.73,Indian,23,No,Yes
+339,11/13/25,16:19:06,Off-Campus,21.97,Asian,49,No,No
+340,11/13/25,18:22:13,Grad Student,31.71,Mexican,27,Yes,No
+341,11/13/25,19:05:41,Dorm,12.23,Indian,29,No,Yes
+342,11/13/25,20:02:11,Grad Student,26.38,Mediterranean,34,No,Yes
+343,11/14/25,15:59:32,Grad Student,29.98,Mediterranean,15,Yes,No
+344,11/14/25,20:27:30,Dorm,14.07,Pizza,31,No,Yes
+345,11/15/25,11:18:01,Dorm,10.36,Pizza,46,Yes,Yes
+346,11/15/25,12:36:03,Dorm,19.04,Pizza,39,No,No
+347,11/16/25,12:57:54,Greek Life,42.85,Breakfast,22,No,No
+348,11/16/25,18:44:43,Grad Student,22.95,Mediterranean,26,No,Yes
+349,11/16/25,18:45:35,Off-Campus,14.01,Salads,15,Yes,No
+350,11/16/25,21:04:48,Grad Student,21.81,Breakfast,30,Yes,Yes
+351,11/16/25,21:55:14,Dorm,23.08,Burgers,44,No,Yes
+352,11/17/25,17:02:57,Dorm,16.27,Mexican,33,No,Yes
+353,11/17/25,20:21:23,Dorm,18.78,Indian,19,No,No
+354,11/18/25,10:05:21,Off-Campus,12.27,Asian,25,Yes,No
+355,11/18/25,17:42:06,Dorm,14.49,Mexican,29,No,Yes
+356,11/19/25,10:10:06,Grad Student,27.07,Mexican,35,No,No
+357,11/19/25,17:52:02,Grad Student,25.27,Mediterranean,36,No,Yes
+358,11/19/25,17:59:06,Dorm,13.08,Burgers,29,No,Yes
+359,11/21/25,10:11:32,Greek Life,29.52,Mediterranean,27,No,No
+360,11/21/25,12:13:58,Grad Student,32.16,Salads,20,No,No
+361,11/21/25,12:26:02,Grad Student,26.88,Pizza,30,No,No
+362,11/21/25,12:56:35,Off-Campus,15.88,Asian,30,No,No
+363,11/21/25,19:31:50,Off-Campus,13.77,Salads,27,No,Yes
+364,11/22/25,18:53:38,Dorm,14.51,Breakfast,45,Yes,Yes
+365,11/22/25,19:32:56,Dorm,5.61,Breakfast,43,No,Yes
+366,11/22/25,19:56:54,Grad Student,26.01,Pizza,31,No,Yes
+367,11/22/25,20:12:06,Dorm,17.72,Burgers,31,Yes,No
+368,11/22/25,20:29:42,Off-Campus,12.99,Breakfast,26,Yes,No
+369,11/23/25,20:07:06,Off-Campus,18.21,Burgers,25,No,No
+370,11/24/25,10:40:13,Dorm,16.91,Burgers,39,No,No
+371,11/24/25,12:41:14,Dorm,5,Burgers,35,Yes,No
+372,11/25/25,17:53:24,Grad Student,30.04,Mexican,23,No,No
+373,11/26/25,19:20:28,Dorm,14.76,Pizza,33,No,No
+374,11/26/25,19:43:08,Greek Life,42.86,Breakfast,20,Yes,Yes
+375,11/27/25,11:29:03,Greek Life,62.31,Burgers,25,No,No
+376,11/27/25,16:41:38,Greek Life,38.18,Pizza,26,Yes,No
+377,11/27/25,17:43:00,Dorm,12.62,Mexican,26,No,Yes
+378,11/27/25,18:22:45,Off-Campus,15.51,Mexican,32,No,No
+379,11/27/25,18:47:41,Dorm,11.93,Salads,28,No,Yes
+380,11/28/25,12:58:37,Dorm,9.2,Burgers,31,No,No
+381,11/28/25,13:20:27,Greek Life,45.61,Salads,27,Yes,No
+382,11/28/25,13:45:57,Off-Campus,16.13,Mexican,26,Yes,Yes
+383,11/28/25,18:30:58,Off-Campus,7.58,Asian,31,Yes,No
+384,11/28/25,18:42:55,Dorm,12.12,Mexican,37,Yes,No
+385,11/28/25,18:58:40,Off-Campus,15.97,Mediterranean,20,No,No
+386,11/28/25,19:13:29,Greek Life,41.32,Mediterranean,38,No,Yes
+387,11/29/25,13:05:18,Dorm,16.41,Indian,30,No,Yes
+388,11/29/25,17:06:21,Dorm,15.81,Mexican,34,No,No
+389,11/29/25,20:22:34,Greek Life,30.02,Salads,39,No,No
+390,11/29/25,22:09:20,Greek Life,50.91,Pizza,27,No,No
+391,11/30/25,19:36:36,Off-Campus,25.63,Salads,43,No,No
+392,11/30/25,20:50:43,Off-Campus,15.57,Pizza,38,Yes,No
+393,12/1/25,11:22:18,Dorm,14.43,Breakfast,30,No,No
+394,12/1/25,16:52:17,Greek Life,58.54,Mexican,26,No,Yes
+395,12/1/25,17:34:00,Grad Student,20.87,Salads,22,No,No
+396,12/1/25,20:37:06,Off-Campus,14.86,Burgers,39,No,Yes
+397,12/1/25,22:32:51,Off-Campus,12.23,Burgers,30,No,Yes
+398,12/2/25,10:38:01,Dorm,5,Burgers,28,No,Yes
+399,12/2/25,12:35:04,Dorm,12.12,Burgers,28,No,No
+400,12/2/25,13:10:08,Dorm,14.13,Mexican,29,Yes,Yes
+401,12/2/25,14:11:55,Off-Campus,20.33,Burgers,31,Yes,No
+402,12/2/25,19:24:30,Grad Student,39.58,Pizza,23,No,Yes
+403,12/2/25,20:44:38,Dorm,19.34,Pizza,40,No,No
+404,12/3/25,14:26:34,Dorm,13.08,Pizza,29,Yes,Yes
+405,12/3/25,15:11:31,Dorm,18.15,Mexican,20,No,No
+406,12/3/25,18:43:44,Dorm,15.49,Breakfast,36,No,Yes
+407,12/3/25,20:49:44,Grad Student,29.57,Mexican,33,No,No
+408,12/3/25,20:59:25,Dorm,10.88,Mexican,24,No,No
+409,12/4/25,13:34:00,Dorm,12.84,Mexican,27,Yes,No
+410,12/4/25,18:36:36,Dorm,11.71,Breakfast,23,Yes,Yes
+411,12/4/25,20:41:13,Grad Student,24.68,Asian,24,Yes,No
+412,12/5/25,10:43:14,Dorm,17.82,Salads,20,No,No
+413,12/5/25,12:56:37,Grad Student,27,Asian,35,No,No
+414,12/5/25,16:16:47,Greek Life,44.51,Pizza,27,Yes,Yes
+415,12/5/25,17:14:05,Dorm,18.07,Burgers,37,No,No
+416,12/5/25,18:04:32,Grad Student,24.01,Burgers,26,No,No
+417,12/5/25,18:30:57,Grad Student,25.52,Salads,29,No,Yes
+418,12/5/25,19:56:30,Greek Life,34.99,Burgers,32,No,Yes
+419,12/5/25,21:57:49,Grad Student,23.77,Asian,23,No,No
+420,12/6/25,10:58:32,Dorm,14.4,Mexican,35,Yes,No
+421,12/6/25,13:53:16,Grad Student,28.52,Salads,34,No,No
+422,12/7/25,10:39:33,Grad Student,18.13,Salads,31,No,Yes
+423,12/7/25,16:22:09,Dorm,15.41,Pizza,27,No,No
+424,12/7/25,18:36:40,Grad Student,35.47,Mexican,27,No,No
+425,12/7/25,20:41:52,Greek Life,64.48,Pizza,26,No,Yes
+426,12/7/25,20:49:35,Greek Life,51.55,Asian,35,No,Yes
+427,12/7/25,22:52:24,Grad Student,28.69,Salads,27,Yes,No
+428,12/8/25,12:28:40,Grad Student,33,Burgers,36,Yes,Yes
+429,12/8/25,12:43:47,Greek Life,48.06,Breakfast,27,No,Yes
+430,12/8/25,17:23:15,Grad Student,16.28,Pizza,14,Yes,Yes
+431,12/8/25,19:46:07,Dorm,9.9,Pizza,31,Yes,No
+432,12/8/25,21:02:43,Dorm,18.32,Salads,25,Yes,Yes
+433,12/9/25,13:34:51,Off-Campus,17.62,Pizza,34,Yes,Yes
+434,12/9/25,13:43:59,Greek Life,57.91,Pizza,26,No,No
+435,12/9/25,17:53:19,Greek Life,53.39,Mexican,32,Yes,Yes
+436,12/11/25,18:24:49,Greek Life,27.15,Burgers,26,No,No
+437,12/11/25,21:14:24,Off-Campus,16.2,Burgers,32,No,No
+438,12/12/25,18:54:51,Dorm,21.79,Mediterranean,29,Yes,Yes
+439,12/13/25,10:00:51,Dorm,17.12,Breakfast,32,No,Yes
+440,12/13/25,17:47:45,Off-Campus,19.97,Burgers,31,No,No
+441,12/14/25,16:14:50,Dorm,19.35,Burgers,30,No,Yes
+442,12/14/25,19:12:20,Dorm,11.32,Mediterranean,38,Yes,Yes
+443,12/15/25,10:57:20,Greek Life,12,Indian,23,No,No
+444,12/15/25,13:31:12,Grad Student,25.27,Breakfast,34,Yes,No
+445,12/15/25,14:06:13,Off-Campus,9.23,Salads,29,No,No
+446,12/15/25,17:21:05,Greek Life,62.38,Pizza,16,No,Yes
+447,12/16/25,11:08:47,Off-Campus,11.08,Mexican,38,No,Yes
+448,12/16/25,12:38:09,Grad Student,30.59,Burgers,18,No,Yes
+449,12/16/25,14:28:47,Off-Campus,15.6,Mexican,36,No,Yes
+450,12/16/25,19:03:23,Grad Student,29.04,Pizza,41,No,No
+451,12/17/25,11:33:25,Greek Life,31.46,Mexican,41,No,No
+452,12/17/25,11:51:32,Grad Student,40.78,Salads,26,No,No
+453,12/17/25,12:18:50,Grad Student,24.06,Pizza,32,No,Yes
+454,12/18/25,12:25:55,Grad Student,25.31,Breakfast,26,No,No
+455,12/18/25,12:33:48,Greek Life,51.62,Mexican,30,Yes,No
+456,12/18/25,13:31:12,Off-Campus,12.28,Burgers,26,No,No
+457,12/18/25,17:18:42,Greek Life,50.97,Mediterranean,31,No,Yes
+458,12/18/25,19:19:36,Dorm,11.07,Mediterranean,39,No,No
+459,12/18/25,19:32:44,Dorm,15.26,Mediterranean,32,No,Yes
+460,12/19/25,17:19:13,Dorm,14.9,Burgers,15,No,No
+461,12/19/25,18:47:46,Grad Student,20.44,Burgers,31,No,Yes
+462,12/19/25,18:48:21,Greek Life,58.91,Asian,28,No,Yes
+463,12/19/25,19:27:10,Grad Student,32.26,Asian,30,No,Yes
+464,12/20/25,10:33:15,Dorm,15.17,Burgers,36,No,No
+465,12/20/25,18:31:27,Grad Student,29.67,Asian,41,No,Yes
+466,12/21/25,12:39:04,Dorm,18.19,Asian,26,No,Yes
+467,12/21/25,13:37:25,Greek Life,47,Pizza,25,Yes,No
+468,12/21/25,15:25:14,Grad Student,34.25,Indian,24,Yes,No
+469,12/21/25,15:46:12,Grad Student,33.76,Mediterranean,31,Yes,Yes
+470,12/21/25,16:16:37,Greek Life,38.87,Mediterranean,29,No,No
+471,12/21/25,17:12:54,Greek Life,34.04,Burgers,19,Yes,No
+472,12/21/25,20:49:55,Dorm,21.92,Asian,26,No,Yes
+473,12/21/25,20:54:58,Dorm,17.41,Pizza,32,No,Yes
+474,12/22/25,11:15:40,Dorm,14.28,Salads,30,No,Yes
+475,12/22/25,20:56:06,Grad Student,29.2,Asian,34,No,Yes
+476,12/24/25,10:12:29,Grad Student,26.71,Mediterranean,27,Yes,Yes
+477,12/24/25,11:39:54,Grad Student,20.6,Asian,37,Yes,No
+478,12/24/25,13:59:09,Dorm,20.66,Pizza,20,No,Yes
+479,12/24/25,15:05:49,Dorm,22.25,Burgers,34,No,Yes
+480,12/24/25,20:14:16,Dorm,20.54,Asian,35,No,No
+481,12/24/25,20:19:16,Grad Student,18.62,Asian,27,No,Yes
+482,12/25/25,11:18:38,Dorm,18.3,Pizza,25,No,No
+483,12/25/25,14:24:39,Grad Student,24.75,Burgers,40,Yes,No
+484,12/25/25,17:22:41,Dorm,18.17,Pizza,37,No,Yes
+485,12/26/25,10:09:30,Dorm,15.96,Asian,26,No,No
+486,12/26/25,18:28:02,Greek Life,53.78,Mediterranean,28,Yes,No
+487,12/27/25,11:57:34,Off-Campus,20.69,Mexican,41,No,No
+488,12/27/25,13:03:23,Greek Life,19.54,Asian,24,No,No
+489,12/28/25,16:41:54,Greek Life,44.54,Salads,29,No,Yes
+490,12/28/25,17:33:09,Off-Campus,9.21,Mexican,34,No,No
+491,12/28/25,17:54:30,Dorm,12.3,Indian,34,No,No
+492,12/28/25,19:35:28,Greek Life,65.31,Mexican,43,No,No
+493,12/28/25,19:39:17,Dorm,19.52,Pizza,30,No,No
+494,12/29/25,19:58:22,Off-Campus,14.43,Pizza,31,No,Yes
+495,12/30/25,10:55:46,Off-Campus,10.49,Pizza,16,No,Yes
+496,12/30/25,17:47:59,Greek Life,40.17,Mexican,29,Yes,Yes
+497,12/30/25,19:50:43,Dorm,14.39,Mediterranean,33,No,Yes
+498,12/31/25,14:38:12,Dorm,10.61,Pizza,32,Yes,No
+499,12/31/25,15:22:37,Grad Student,32.14,Salads,16,No,Yes
+500,12/31/25,17:56:46,Dorm,13.85,Breakfast,17,Yes,No
+501,1/1/26,13:21:51,Grad Student,37.79,Pizza,24,Yes,Yes
+502,1/1/26,14:21:53,Off-Campus,14.08,Indian,39,No,No
+503,1/1/26,14:26:06,Dorm,8.24,Burgers,28,No,Yes
+504,1/1/26,18:13:34,Grad Student,21.64,Mexican,29,No,No
+505,1/1/26,21:00:00,Off-Campus,18.93,Mexican,33,No,No
+506,1/1/26,22:14:47,Off-Campus,16.4,Burgers,26,Yes,Yes
+507,1/2/26,10:42:57,Off-Campus,24.27,Mexican,15,No,
+508,1/2/26,17:09:54,Dorm,20.79,Mexican,32,No,
+509,1/3/26,15:23:57,Greek Life,42.75,Asian,32,No,Yes
+510,1/3/26,17:51:30,Dorm,17.15,Burgers,28,No,Yes
+511,1/3/26,18:23:28,Dorm,16.83,Asian,25,Yes,Yes
+512,1/3/26,19:30:29,Grad Student,30.23,Asian,25,No,Yes
+513,1/4/26,17:50:19,Off-Campus,13.05,Asian,29,No,No
+514,1/5/26,13:51:26,Grad Student,36.46,Mediterranean,19,No,No
+515,1/5/26,18:57:07,Greek Life,42.93,Asian,25,No,No
+516,1/5/26,19:54:16,Dorm,17.18,Pizza,30,No,Yes
+517,1/6/26,12:39:42,Dorm,12.83,Salads,21,Yes,No
+518,1/6/26,13:39:17,Dorm,10.12,Mexican,24,Yes,
+519,1/6/26,14:26:19,Greek Life,38.5,Asian,41,No,
+520,1/6/26,20:42:12,Off-Campus,16.5,Pizza,37,No,No
+521,1/6/26,20:59:12,Off-Campus,15.59,Asian,27,Yes,Yes
+522,1/7/26,11:01:46,Grad Student,32.17,Asian,30,No,No
+523,1/7/26,12:00:29,Dorm,9.71,Salads,30,No,Yes
+524,1/7/26,12:34:20,Dorm,15.96,Burgers,20,Yes,
+525,1/8/26,13:16:58,Dorm,13.13,Breakfast,33,No,Yes
+526,1/9/26,14:31:11,Off-Campus,21.04,Burgers,17,Yes,No
+527,1/9/26,20:33:13,Off-Campus,15.7,Pizza,21,No,No
+528,1/10/26,11:19:19,Dorm,11.02,Pizza,30,No,No
+529,1/11/26,13:37:27,Grad Student,28.6,Salads,23,No,No
+530,1/12/26,10:51:18,Dorm,14.71,Breakfast,32,No,No
+531,1/12/26,14:18:55,Greek Life,42.9,Pizza,27,Yes,No
+532,1/12/26,21:00:45,Dorm,5,Pizza,23,Yes,
+533,1/13/26,14:22:43,Dorm,11.23,Pizza,38,No,No
+534,1/13/26,18:20:53,Off-Campus,21.38,Pizza,29,Yes,
+535,1/13/26,20:01:11,Grad Student,12.71,Indian,34,No,
+536,1/14/26,19:16:10,Dorm,15.7,Pizza,24,No,Yes
+537,1/15/26,16:15:46,Grad Student,21.34,Mexican,19,No,Yes
+538,1/15/26,17:38:38,Off-Campus,28.33,Burgers,31,No,Yes
+539,1/15/26,17:52:51,Off-Campus,22.92,Asian,26,No,No
+540,1/16/26,13:55:27,Off-Campus,29.41,Asian,31,No,No
+541,1/16/26,15:49:24,Dorm,15.37,Mexican,38,Yes,Yes
+542,1/16/26,17:42:18,Dorm,17.28,Burgers,21,Yes,No
+543,1/17/26,18:24:35,Off-Campus,11.74,Indian,38,No,Yes
+544,1/18/26,15:39:03,Off-Campus,23.09,Pizza,25,No,No
+545,1/18/26,16:38:24,Grad Student,28.34,Salads,33,No,No
+546,1/18/26,17:12:18,Off-Campus,8.35,Salads,35,Yes,Yes
+547,1/18/26,18:34:22,Greek Life,36.91,Breakfast,28,No,Yes
+548,1/19/26,17:33:06,Greek Life,24.55,Pizza,34,No,Yes
+549,1/19/26,17:36:30,Greek Life,44.36,Mexican,27,No,No
+550,1/19/26,18:55:08,Off-Campus,15.17,Mexican,40,Yes,No
+551,1/19/26,19:45:24,Grad Student,20.78,Burgers,34,Yes,No
+552,1/19/26,21:16:10,Dorm,17.8,Mexican,32,Yes,No
+553,1/20/26,13:41:08,Greek Life,62.91,Breakfast,31,No,
+554,1/21/26,21:45:46,Dorm,16.58,Burgers,32,No,Yes
+555,1/22/26,13:23:55,Dorm,17.92,Indian,34,No,No
+556,1/22/26,15:20:31,Off-Campus,16.91,Burgers,28,Yes,No
+557,1/22/26,17:40:41,Grad Student,34.29,Breakfast,35,Yes,No
+558,1/22/26,20:45:58,Off-Campus,16.79,Pizza,33,No,Yes
+559,1/22/26,21:47:37,Grad Student,27.29,Mediterranean,33,No,
+560,1/23/26,11:40:17,Off-Campus,12.9,Indian,29,No,
+561,1/23/26,18:29:53,Greek Life,42.83,Mexican,28,Yes,No
+562,1/23/26,19:27:38,Grad Student,30.13,Mediterranean,26,No,No
+563,1/23/26,20:39:22,Grad Student,22.06,Mediterranean,42,No,No
+564,1/23/26,20:56:15,Off-Campus,10.23,Mexican,35,No,Yes
+565,1/24/26,20:51:11,Grad Student,30.79,Asian,27,Yes,
+566,1/25/26,11:28:34,Off-Campus,16.22,Asian,39,Yes,Yes
+567,1/25/26,14:10:29,Off-Campus,14.59,Mediterranean,34,No,Yes
+568,1/25/26,15:33:05,Greek Life,29.71,Burgers,29,No,No
+569,1/25/26,19:35:10,Dorm,5.49,Pizza,36,Yes,No
+570,1/25/26,20:45:41,Dorm,8.82,Asian,40,Yes,Yes
+571,1/25/26,21:13:46,Dorm,19.34,Indian,32,Yes,Yes
+572,1/26/26,11:51:39,Grad Student,34.24,Asian,30,No,Yes
+573,1/26/26,17:02:21,Greek Life,65.83,Pizza,34,Yes,No
+574,1/27/26,17:07:31,Off-Campus,12.28,Pizza,25,Yes,No
+575,1/27/26,19:14:11,Grad Student,26.24,Mexican,30,No,Yes
+576,1/28/26,12:56:02,Greek Life,62.31,Salads,37,Yes,No
+577,1/28/26,14:34:14,Grad Student,44.38,Salads,30,No,No
+578,1/28/26,18:26:15,Off-Campus,13.27,Burgers,27,No,Yes
+579,1/29/26,10:26:19,Off-Campus,7.09,Indian,36,No,No
+580,1/29/26,17:11:12,Off-Campus,12.47,Indian,30,Yes,No
+581,1/29/26,17:35:17,Off-Campus,18.7,Asian,36,Yes,No
+582,1/29/26,20:03:08,Dorm,24.57,Pizza,33,No,
+583,1/29/26,22:29:50,Off-Campus,22.5,Pizza,15,No,No
+584,1/30/26,12:17:09,Off-Campus,14.65,Mexican,16,No,No
+585,1/30/26,18:20:04,Dorm,5,Pizza,24,No,No
+586,1/30/26,19:06:02,Off-Campus,23.84,Burgers,34,No,Yes
+587,1/30/26,19:54:27,Dorm,9.97,Burgers,23,Yes,Yes
+588,1/30/26,20:07:37,Dorm,11.71,Pizza,26,No,Yes
+589,2/1/26,12:43:42,Dorm,26.85,Burgers,25,No,No
+590,2/2/26,15:53:37,Grad Student,24.02,Mexican,38,Yes,
+591,2/3/26,10:10:36,Dorm,20.3,Burgers,37,No,No
+592,2/3/26,11:18:04,Greek Life,53.45,Mediterranean,34,No,No
+593,2/3/26,11:59:01,Grad Student,21,Asian,31,No,No
+594,2/3/26,13:19:10,Off-Campus,15.14,Mediterranean,17,Yes,No
+595,2/3/26,17:04:01,Dorm,16.17,Pizza,18,Yes,No
+596,2/3/26,22:43:23,Dorm,22.06,Asian,53,Yes,No
+597,2/4/26,14:31:43,Dorm,17.79,Mexican,31,No,No
+598,2/4/26,16:11:10,Grad Student,28.78,Pizza,22,No,No
+599,2/4/26,17:54:16,Off-Campus,18.9,Burgers,32,No,Yes
+600,2/4/26,18:29:49,Grad Student,23.65,Pizza,27,Yes,No
+601,2/4/26,20:38:47,Dorm,10.33,Burgers,48,No,No
+602,2/4/26,21:04:19,Dorm,11.27,Salads,20,No,No
+603,2/5/26,13:34:32,Greek Life,36.83,Mexican,40,Yes,No
+604,2/5/26,16:58:59,Grad Student,17,Mediterranean,34,No,No
+605,2/5/26,17:47:59,Dorm,17.13,Burgers,27,Yes,No
+606,2/5/26,21:26:02,Grad Student,34.65,Salads,32,Yes,No
+607,2/6/26,11:20:36,Off-Campus,20.72,Burgers,34,No,
+608,2/6/26,19:52:54,Off-Campus,16.32,Mexican,25,No,
+609,2/7/26,12:15:34,Off-Campus,22.31,Indian,35,No,Yes
+610,2/7/26,15:14:49,Dorm,17.49,Pizza,33,No,No
+611,2/7/26,15:47:26,Grad Student,28.91,Salads,25,No,No
+612,2/7/26,17:44:36,Greek Life,52.05,Indian,31,No,Yes
+613,2/7/26,18:15:09,Dorm,14.83,Indian,18,No,No
+614,2/7/26,22:23:44,Off-Campus,13.45,Breakfast,26,Yes,Yes
+615,2/8/26,16:31:17,Grad Student,28.11,Mediterranean,18,No,No
+616,2/8/26,16:39:44,Dorm,17.69,Asian,23,No,Yes
+617,2/8/26,19:07:29,Dorm,16.87,Mediterranean,32,No,Yes
+618,2/8/26,19:32:43,Off-Campus,16.52,Asian,31,No,No
+619,2/10/26,12:36:25,Grad Student,30.3,Indian,21,No,No
+620,2/10/26,17:37:02,Dorm,17.98,Salads,35,No,No
+621,2/10/26,18:30:22,Off-Campus,10.83,Pizza,36,Yes,
+622,2/10/26,18:39:59,Dorm,17.96,Pizza,37,Yes,No
+623,2/11/26,10:30:58,Dorm,11.26,Mexican,38,No,No
+624,2/11/26,12:01:47,Off-Campus,19.4,Indian,25,Yes,Yes
+625,2/12/26,11:54:47,Dorm,25.25,Burgers,24,Yes,No
+626,2/12/26,12:34:10,Dorm,12.76,Pizza,29,No,No
+627,2/12/26,17:25:53,Greek Life,44.94,Pizza,26,No,No
+628,2/12/26,22:57:56,Dorm,14.3,Breakfast,43,No,Yes
+629,2/13/26,12:40:29,Greek Life,45.82,Mediterranean,30,No,No
+630,2/13/26,18:28:22,Dorm,16.27,Mexican,31,No,No
+631,2/14/26,11:01:18,Off-Campus,21.62,Asian,29,Yes,No
+632,2/14/26,19:03:18,Dorm,13.34,Pizza,40,Yes,No
+633,2/14/26,19:26:11,Dorm,8.35,Mediterranean,26,Yes,Yes
+634,2/14/26,19:26:22,Grad Student,31.91,Asian,32,No,
+635,2/14/26,20:42:48,Dorm,6.13,Mexican,26,No,No
+636,2/15/26,12:45:33,Greek Life,37.49,Burgers,32,No,No
+637,2/15/26,18:57:50,Greek Life,38.64,Burgers,42,No,No
+638,2/15/26,20:27:41,Greek Life,52.69,Burgers,27,Yes,Yes
+639,2/16/26,10:04:38,Off-Campus,17.82,Mexican,21,No,No
+640,2/16/26,12:44:25,Dorm,12.25,Mexican,20,No,Yes
+641,2/16/26,13:29:27,Dorm,22.13,Asian,40,No,No
+642,2/16/26,13:59:02,Greek Life,56.77,Pizza,32,Yes,No
+643,2/16/26,14:35:54,Off-Campus,24.3,Asian,25,Yes,
+644,2/16/26,17:40:52,Dorm,15.85,Pizza,24,Yes,
+645,2/16/26,19:24:36,Dorm,10.47,Salads,36,Yes,Yes
+646,2/17/26,12:38:46,Off-Campus,21.17,Asian,19,Yes,
+647,2/17/26,19:25:42,Dorm,6.87,Asian,43,No,No
+648,2/18/26,19:28:39,Grad Student,19.92,Mediterranean,38,No,Yes
+649,2/18/26,20:30:35,Grad Student,32.07,Asian,23,No,No
+650,2/19/26,13:48:00,Dorm,7.98,Breakfast,28,Yes,Yes
+651,2/19/26,15:27:13,Dorm,13.97,Indian,32,No,No
+652,2/19/26,18:13:19,Dorm,6.07,Breakfast,32,Yes,No
+653,2/19/26,20:09:13,Dorm,19.46,Burgers,27,Yes,No
+654,2/19/26,20:17:00,Greek Life,43.55,Burgers,19,No,No
+655,2/20/26,13:39:57,Greek Life,61.33,Indian,46,Yes,No
+656,2/21/26,15:07:41,Dorm,13.13,Pizza,25,No,Yes
+657,2/21/26,16:43:26,Off-Campus,19.16,Asian,24,No,No
+658,2/21/26,18:00:25,Off-Campus,19.32,Mexican,36,Yes,No
+659,2/21/26,18:58:05,Greek Life,53.87,Mediterranean,29,Yes,Yes
+660,2/21/26,22:50:01,Grad Student,41.02,Asian,35,Yes,
+661,2/22/26,15:50:29,Off-Campus,20.19,Asian,40,Yes,No
+662,2/22/26,17:07:24,Greek Life,34.93,Burgers,37,Yes,Yes
+663,2/22/26,18:45:54,Dorm,11.01,Pizza,33,No,Yes
+664,2/22/26,20:31:32,Grad Student,24.84,Pizza,42,Yes,No
+665,2/22/26,22:56:45,Dorm,17.45,Burgers,36,No,No
+666,2/23/26,10:20:34,Grad Student,17.59,Breakfast,35,No,Yes
+667,2/23/26,12:18:47,Dorm,12.62,Indian,30,No,Yes
+668,2/23/26,17:34:55,Dorm,15.42,Pizza,38,No,No
+669,2/24/26,15:13:09,Grad Student,30.81,Asian,33,No,Yes
+670,2/25/26,10:16:31,Greek Life,52.62,Pizza,27,No,No
+671,2/25/26,12:56:58,Grad Student,32.61,Indian,35,No,
+672,2/25/26,13:34:36,Dorm,17.19,Pizza,18,No,Yes
+673,2/25/26,18:39:19,Grad Student,22.1,Mexican,36,No,No
+674,2/26/26,11:26:23,Greek Life,56.18,Breakfast,43,No,No
+675,2/27/26,10:41:21,Off-Campus,14.11,Mexican,33,No,No
+676,2/27/26,11:33:18,Grad Student,21.37,Asian,36,No,
+677,2/27/26,12:15:05,Off-Campus,17.26,Mediterranean,30,No,Yes
+678,2/27/26,15:13:55,Dorm,22.73,Mexican,20,No,Yes
+679,2/27/26,15:17:59,Off-Campus,12.11,Indian,20,No,No
+680,2/27/26,17:53:47,Off-Campus,11.77,Mediterranean,16,No,No
+681,2/28/26,12:30:47,Dorm,7.63,Mexican,37,No,No
+682,2/28/26,19:10:01,Off-Campus,16.66,Mexican,30,No,Yes
+683,2/28/26,19:41:10,Off-Campus,17.73,Asian,39,Yes,Yes
+684,3/1/26,12:59:12,Off-Campus,14.67,Pizza,32,Yes,Yes
+685,3/1/26,19:22:43,Grad Student,34.13,Indian,41,Yes,
+686,3/2/26,10:33:12,Grad Student,27.03,Pizza,22,No,No
+687,3/2/26,18:57:36,Grad Student,36.25,Mediterranean,34,No,Yes
+688,3/3/26,12:24:46,Greek Life,41.2,Mexican,16,No,No
+689,3/3/26,16:16:55,Dorm,12.78,Pizza,23,No,
+690,3/3/26,18:11:12,Off-Campus,21.23,Salads,37,No,Yes
+691,3/3/26,18:27:49,Dorm,19.37,Burgers,27,No,
+692,3/3/26,18:58:31,Off-Campus,10.81,Pizza,36,No,No
+693,3/3/26,20:43:07,Off-Campus,12.48,Salads,40,No,No
+694,3/3/26,21:10:21,Grad Student,23.34,Pizza,39,No,No
+695,3/4/26,14:07:22,Grad Student,38.73,Burgers,38,Yes,Yes
+696,3/4/26,16:12:31,Grad Student,20.47,Asian,32,No,
+697,3/5/26,11:52:01,Dorm,14.03,Pizza,26,No,Yes
+698,3/5/26,12:03:19,Dorm,11.33,Pizza,25,Yes,
+699,3/5/26,14:16:59,Dorm,12.07,Asian,28,No,No
+700,3/5/26,15:56:27,Dorm,16.3,Salads,38,No,No
+701,3/5/26,17:21:59,Greek Life,49.27,Burgers,37,No,No
+702,3/5/26,20:47:04,Greek Life,26.11,Pizza,40,No,No
+703,3/5/26,22:13:46,Dorm,19.43,Mexican,34,Yes,No
+704,3/6/26,19:37:12,Off-Campus,10.4,Burgers,30,Yes,Yes
+705,3/7/26,13:33:04,Grad Student,20.56,Pizza,32,No,Yes
+706,3/7/26,13:53:56,Dorm,13.34,Asian,29,No,No
+707,3/7/26,14:23:34,Off-Campus,26.69,Mexican,29,No,No
+708,3/7/26,21:40:32,Off-Campus,17.79,Mediterranean,37,No,No
+709,3/8/26,19:51:47,Off-Campus,14.4,Salads,35,Yes,
+710,3/9/26,19:54:35,Dorm,15.08,Pizza,35,Yes,
+711,3/10/26,11:43:35,Off-Campus,22.11,Mexican,42,Yes,No
+712,3/10/26,11:50:09,Greek Life,56.04,Pizza,37,No,Yes
+713,3/10/26,16:54:17,Dorm,17.23,Pizza,39,No,No
+714,3/10/26,18:45:24,Dorm,11.63,Burgers,29,No,Yes
+715,3/10/26,19:19:37,Dorm,20.84,Pizza,22,No,Yes
+716,3/11/26,10:51:47,Dorm,20.8,Indian,29,No,No
+717,3/11/26,12:16:24,Grad Student,41.01,Pizza,25,Yes,Yes
+718,3/11/26,14:01:01,Dorm,19.33,Burgers,24,No,Yes
+719,3/11/26,14:06:30,Off-Campus,18.33,Pizza,36,No,No
+720,3/11/26,17:29:33,Off-Campus,16.46,Pizza,34,No,
+721,3/11/26,20:01:55,Greek Life,34.41,Pizza,29,No,Yes
+722,3/12/26,11:49:32,Off-Campus,26.17,Asian,31,No,Yes
+723,3/12/26,14:37:53,Off-Campus,16.48,Mediterranean,30,No,Yes
+724,3/12/26,20:40:27,Grad Student,34.01,Breakfast,35,No,No
+725,3/13/26,10:53:43,Off-Campus,15.28,Asian,25,No,Yes
+726,3/13/26,12:11:15,Greek Life,69.46,Pizza,27,No,No
+727,3/13/26,12:14:55,Greek Life,31.72,Pizza,24,No,No
+728,3/14/26,17:29:56,Off-Campus,18.36,Burgers,28,Yes,Yes
+729,3/14/26,19:00:25,Dorm,15.63,Mexican,33,Yes,No
+730,3/15/26,10:39:18,Dorm,13.44,Pizza,27,No,Yes
+731,3/15/26,11:37:58,Grad Student,20.72,Indian,15,No,No
+732,3/15/26,11:45:51,Greek Life,41.47,Burgers,30,No,Yes
+733,3/15/26,15:46:55,Dorm,20.27,Burgers,36,Yes,Yes
+734,3/15/26,19:51:31,Grad Student,24.19,Burgers,36,Yes,Yes
+735,3/15/26,20:19:39,Off-Campus,20.68,Mediterranean,21,No,No
+736,3/16/26,11:43:11,Dorm,6.83,Mexican,38,No,No
+737,3/16/26,13:22:04,Greek Life,54.57,Mexican,25,No,No
+738,3/16/26,20:37:15,Grad Student,29.74,Salads,39,Yes,
+739,3/17/26,13:29:08,Dorm,20.29,Asian,28,No,Yes
+740,3/17/26,15:37:31,Grad Student,11.59,Mediterranean,12,No,Yes
+741,3/17/26,17:17:03,Grad Student,23.3,Pizza,38,Yes,No
+742,3/17/26,17:18:29,Greek Life,21.83,Mexican,36,Yes,No
+743,3/17/26,17:35:04,Greek Life,58.5,Mexican,26,No,No
+744,3/17/26,20:11:20,Off-Campus,16.57,Asian,22,No,No
+745,3/18/26,10:43:06,Dorm,15.13,Salads,39,No,Yes
+746,3/18/26,12:28:12,Grad Student,16.51,Asian,19,No,Yes
+747,3/18/26,13:01:36,Off-Campus,20.49,Pizza,15,No,No
+748,3/18/26,17:38:54,Dorm,13.08,Mexican,32,Yes,Yes
+749,3/19/26,11:33:49,Greek Life,34.76,Pizza,27,No,No
+750,3/19/26,18:03:15,Dorm,6.46,Indian,29,No,Yes
+751,3/20/26,10:57:52,Grad Student,30.43,Pizza,26,Yes,No
+752,3/20/26,13:14:31,Grad Student,26.69,Asian,36,Yes,Yes
+753,3/20/26,17:40:28,Off-Campus,16.14,Pizza,29,Yes,No
+754,3/20/26,17:52:35,Dorm,17.05,Mexican,31,No,Yes
+755,3/20/26,18:14:31,Dorm,16.21,Asian,30,No,Yes
+756,3/20/26,20:24:13,Off-Campus,19.72,Asian,29,No,No
+757,3/20/26,21:07:09,Off-Campus,19.96,Burgers,28,No,Yes
+758,3/21/26,11:48:39,Grad Student,15.27,Asian,23,Yes,No
+759,3/21/26,13:39:50,Grad Student,21.43,Asian,25,No,No
+760,3/21/26,19:36:32,Greek Life,30.81,Mediterranean,30,No,No
+761,3/21/26,20:07:31,Dorm,10.35,Burgers,23,No,No
+762,3/22/26,10:07:25,Dorm,7.75,Pizza,41,No,
+763,3/22/26,13:06:25,Grad Student,26.34,Indian,28,Yes,No
+764,3/22/26,19:46:47,Grad Student,24.49,Salads,36,No,Yes
+765,3/22/26,20:14:57,Off-Campus,13.06,Breakfast,35,No,No
+766,3/23/26,13:46:29,Grad Student,27.35,Salads,22,No,No
+767,3/23/26,13:50:49,Greek Life,41.93,Pizza,21,No,No
+768,3/23/26,15:25:39,Grad Student,33.07,Asian,18,Yes,Yes
+769,3/23/26,18:42:20,Greek Life,38.75,Mexican,37,Yes,No
+770,3/23/26,19:43:35,Greek Life,46.56,Asian,30,No,No
+771,3/23/26,20:05:05,Dorm,23.72,Asian,36,No,No
+772,3/23/26,20:40:17,Grad Student,26.37,Breakfast,30,No,Yes
+773,3/23/26,20:54:31,Off-Campus,17.45,Mexican,21,Yes,No
+774,3/23/26,21:45:03,Dorm,19.33,Asian,27,No,
+775,3/24/26,12:16:40,Grad Student,23.4,Salads,30,No,No
+776,3/24/26,14:48:08,Grad Student,19.22,Mexican,30,No,Yes
+777,3/24/26,21:13:55,Off-Campus,24.85,Burgers,33,Yes,
+778,3/25/26,10:09:07,Dorm,12.57,Mediterranean,42,No,No
+779,3/25/26,12:21:18,Grad Student,24.05,Asian,30,No,No
+780,3/25/26,12:26:43,Dorm,18.02,Burgers,38,Yes,
+781,3/25/26,12:50:25,Dorm,22.88,Mediterranean,26,Yes,No
+782,3/25/26,18:08:51,Dorm,5.92,Indian,37,No,No
+783,3/26/26,11:42:30,Greek Life,34.44,Mexican,12,No,No
+784,3/26/26,12:58:36,Grad Student,32.64,Mediterranean,25,No,No
+785,3/26/26,17:13:14,Off-Campus,22.33,Burgers,25,Yes,Yes
+786,3/27/26,17:08:48,Dorm,19.22,Burgers,34,No,No
+787,3/27/26,17:50:17,Dorm,16.83,Pizza,29,Yes,Yes
+788,3/28/26,10:17:07,Dorm,12.86,Burgers,23,No,Yes
+789,3/28/26,13:00:31,Dorm,18.16,Burgers,18,No,Yes
+790,3/28/26,14:05:19,Greek Life,46.84,Asian,26,Yes,No
+791,3/28/26,18:46:47,Greek Life,48.18,Mexican,35,No,No
+792,4/1/26,10:52:20,Off-Campus,22.7,Pizza,31,No,Yes
+793,4/1/26,12:12:05,Grad Student,12.28,Asian,27,No,
+794,4/1/26,12:49:12,Dorm,18.93,Pizza,27,Yes,No
+795,4/1/26,19:00:24,Dorm,15.74,Mexican,35,Yes,Yes
+796,4/2/26,11:30:42,Dorm,17.25,Asian,30,No,Yes
+797,4/2/26,13:47:20,Dorm,16.2,Breakfast,38,Yes,No
+798,4/2/26,19:27:38,Off-Campus,17.58,Burgers,23,No,Yes
+799,4/2/26,20:10:23,Dorm,19.01,Mexican,29,No,No
+800,4/2/26,22:45:49,Off-Campus,18.04,Mediterranean,40,Yes,No
+801,4/3/26,15:38:34,Grad Student,33.47,Asian,39,No,Yes
+802,4/3/26,17:46:15,Dorm,17.54,Pizza,29,No,No
+803,4/3/26,20:12:09,Off-Campus,18.4,Indian,30,No,Yes
+804,4/3/26,20:58:45,Greek Life,45.15,Mediterranean,19,No,Yes
+805,4/3/26,21:11:27,Greek Life,30.06,Mediterranean,28,Yes,Yes
+806,4/4/26,12:48:00,Off-Campus,13.52,Pizza,19,Yes,Yes
+807,4/4/26,18:24:06,Dorm,15.47,Asian,26,No,No
+808,4/4/26,18:24:27,Greek Life,42.88,Pizza,26,No,No
+809,4/5/26,15:04:35,Grad Student,26.79,Indian,37,No,
+810,4/5/26,18:06:25,Greek Life,69.43,Burgers,31,No,Yes
+811,4/5/26,18:47:42,Off-Campus,23.47,Pizza,19,No,No
+812,4/5/26,20:00:22,Grad Student,35.19,Pizza,23,Yes,Yes
+813,4/6/26,11:34:42,Greek Life,66.64,Salads,28,Yes,Yes
+814,4/7/26,11:37:35,Greek Life,59.58,Burgers,16,Yes,Yes
+815,4/7/26,17:14:56,Dorm,22.02,Mexican,38,No,
+816,4/7/26,17:15:02,Grad Student,29.24,Salads,35,No,Yes
+817,4/7/26,17:16:07,Grad Student,26.04,Mediterranean,26,No,Yes
+818,4/7/26,17:53:40,Off-Campus,20.7,Mediterranean,21,No,Yes
+819,4/7/26,17:56:59,Dorm,16.25,Mexican,23,No,Yes
+820,4/8/26,13:17:40,Grad Student,25.6,Pizza,30,No,
+821,4/8/26,15:21:15,Off-Campus,18.46,Indian,32,No,No
+822,4/8/26,17:08:23,Grad Student,22.3,Asian,30,No,No
+823,4/8/26,18:19:18,Off-Campus,6.38,Burgers,22,No,No
+824,4/9/26,10:33:45,Grad Student,36.44,Asian,21,No,Yes
+825,4/9/26,11:07:05,Dorm,11.76,Pizza,38,No,Yes
+826,4/9/26,12:23:19,Off-Campus,11.05,Mexican,41,Yes,No
+827,4/9/26,21:05:07,Dorm,10.73,Asian,30,No,Yes
+828,4/10/26,13:00:43,Grad Student,13.8,Asian,26,No,No
+829,4/12/26,12:13:37,Grad Student,16.09,Burgers,40,No,No
+830,4/12/26,19:35:17,Dorm,7.52,Pizza,21,No,Yes
+831,4/12/26,20:59:27,Off-Campus,17.66,Pizza,25,No,No
+832,4/12/26,22:58:31,Off-Campus,11.88,Salads,16,No,
+833,4/13/26,10:10:12,Greek Life,48.45,Salads,12,No,No
+834,4/13/26,10:23:24,Grad Student,17,Mediterranean,31,No,
+835,4/13/26,12:27:32,Grad Student,21.23,Burgers,25,No,No
+836,4/13/26,14:22:27,Off-Campus,29.05,Asian,24,No,Yes
+837,4/13/26,17:19:03,Dorm,12.54,Burgers,28,No,No
+838,4/14/26,10:09:34,Dorm,16.82,Burgers,39,No,No
+839,4/14/26,11:01:14,Greek Life,39.92,Mediterranean,32,Yes,Yes
+840,4/14/26,18:30:31,Greek Life,12,Indian,28,No,No
+841,4/14/26,19:13:32,Off-Campus,19.12,Mexican,30,No,Yes
+842,4/14/26,20:06:45,Greek Life,12,Indian,25,Yes,No
+843,4/15/26,15:08:17,Greek Life,37.31,Pizza,41,No,No
+844,4/15/26,17:58:27,Greek Life,57.39,Breakfast,33,No,
+845,4/15/26,18:11:12,Greek Life,53.11,Salads,32,Yes,Yes
+846,4/16/26,11:00:47,Dorm,11.94,Breakfast,25,No,No
+847,4/16/26,12:41:03,Dorm,13.81,Burgers,35,No,Yes
+848,4/16/26,18:01:37,Dorm,9.74,Burgers,26,No,Yes
+849,4/17/26,10:10:28,Grad Student,27.03,Salads,23,No,Yes
+850,4/17/26,10:42:56,Off-Campus,14.82,Asian,34,No,Yes
+851,4/17/26,12:49:07,Dorm,24.5,Pizza,13,No,No
+852,4/17/26,20:09:40,Dorm,14.42,Pizza,25,No,No
+853,4/17/26,22:42:34,Dorm,9.45,Mexican,33,No,Yes
+854,4/18/26,10:29:10,Greek Life,69.78,Mexican,19,No,Yes
+855,4/18/26,11:02:34,Off-Campus,18.1,Pizza,32,No,Yes
+856,4/18/26,11:26:57,Off-Campus,14.61,Pizza,26,No,Yes
+857,4/18/26,13:26:04,Dorm,14.07,Breakfast,33,No,No
+858,4/18/26,14:04:42,Dorm,15.58,Pizza,20,No,Yes
+859,4/18/26,15:54:45,Off-Campus,20.36,Mediterranean,32,No,Yes
+860,4/18/26,16:31:04,Dorm,9.08,Mexican,29,No,No
+861,4/19/26,13:30:18,Off-Campus,20.74,Salads,27,Yes,Yes
+862,4/19/26,18:32:37,Off-Campus,17.77,Pizza,29,No,Yes
+863,4/20/26,11:55:33,Grad Student,35.74,Mediterranean,21,Yes,Yes
+864,4/20/26,12:10:43,Grad Student,37.76,Indian,25,Yes,Yes
+865,4/20/26,13:10:05,Off-Campus,16.7,Burgers,37,No,No
+866,4/20/26,13:17:44,Dorm,15.03,Asian,25,No,No
+867,4/21/26,10:52:13,Off-Campus,17.74,Burgers,30,No,Yes
+868,4/21/26,12:10:56,Off-Campus,20.2,Mexican,36,Yes,
+869,4/21/26,13:29:43,Off-Campus,20.27,Mexican,34,No,Yes
+870,4/21/26,14:45:28,Greek Life,50.23,Mexican,29,No,No
+871,4/21/26,16:10:26,Grad Student,29.65,Salads,25,No,Yes
+872,4/21/26,19:36:08,Grad Student,29.06,Indian,31,No,No
+873,4/22/26,17:22:55,Greek Life,43.34,Asian,33,No,No
+874,4/23/26,10:08:30,Off-Campus,22.11,Pizza,18,Yes,
+875,4/23/26,10:18:02,Off-Campus,19.7,Breakfast,29,Yes,No
+876,4/23/26,12:45:01,Greek Life,60.75,Breakfast,44,No,Yes
+877,4/23/26,16:11:12,Off-Campus,24.68,Mexican,30,Yes,Yes
+878,4/23/26,18:21:11,Greek Life,29.57,Burgers,19,No,Yes
+879,4/23/26,22:06:08,Dorm,11.45,Indian,41,Yes,Yes
+880,4/23/26,22:45:37,Dorm,16.82,Breakfast,30,No,Yes
+881,4/24/26,11:12:26,Dorm,11.74,Indian,28,No,No
+882,4/24/26,12:44:34,Greek Life,45.98,Mediterranean,25,No,No
+883,4/24/26,17:49:29,Dorm,19.31,Burgers,22,No,Yes
+884,4/24/26,18:57:30,Dorm,17.37,Pizza,32,No,No
+885,4/25/26,12:30:48,Grad Student,23.14,Asian,36,No,No
+886,4/25/26,14:08:15,Greek Life,47.19,Breakfast,25,No,Yes
+887,4/25/26,14:17:47,Off-Campus,20.09,Mediterranean,41,Yes,No
+888,4/25/26,20:41:18,Dorm,14.71,Burgers,26,No,Yes
+889,4/25/26,22:08:07,Off-Campus,26.56,Pizza,27,No,
+890,4/26/26,20:30:37,Off-Campus,18.48,Mexican,31,Yes,Yes
+891,4/27/26,18:39:13,Grad Student,33.43,Asian,27,Yes,
+892,4/27/26,22:10:07,Greek Life,50.79,Burgers,47,Yes,Yes
+893,4/28/26,11:35:25,Off-Campus,14.07,Breakfast,39,No,No
+894,4/28/26,14:44:47,Off-Campus,27.47,Pizza,35,No,No
+895,4/28/26,18:52:28,Off-Campus,18.73,Mexican,35,No,Yes
+896,4/28/26,19:11:28,Dorm,13.87,Asian,28,No,
+897,4/28/26,20:40:53,Dorm,15.8,Breakfast,36,Yes,Yes
+898,4/29/26,13:44:11,Greek Life,59.06,Burgers,30,Yes,No
+899,4/29/26,18:59:34,Grad Student,21.56,Salads,24,No,No
+900,4/30/26,10:49:41,Dorm,16.54,Burgers,33,No,No
+901,4/30/26,11:39:12,Greek Life,49.26,Asian,31,No,Yes
+902,4/30/26,20:03:22,Greek Life,59.32,Burgers,30,Yes,No
+903,4/30/26,20:06:46,Dorm,7.85,Salads,28,No,Yes
+904,5/1/26,11:53:51,Dorm,14.72,Burgers,33,No,
+905,5/1/26,12:59:53,Grad Student,29.91,Pizza,41,No,Yes
+906,5/2/26,11:37:00,Grad Student,31.66,Indian,41,No,No
+907,5/2/26,12:32:14,Dorm,15.2,Burgers,24,No,Yes
+908,5/2/26,15:02:17,Dorm,15.96,Pizza,32,No,No
+909,5/2/26,22:15:04,Dorm,14.46,Indian,29,No,Yes
+910,5/3/26,11:36:53,Grad Student,31.55,Burgers,26,No,No
+911,5/3/26,12:45:05,Grad Student,21.98,Asian,41,No,No
+912,5/3/26,17:47:46,Grad Student,35.25,Mediterranean,36,No,No
+913,5/4/26,12:07:22,Grad Student,45.19,Asian,27,No,No
+914,5/4/26,21:46:57,Off-Campus,10.95,Indian,43,Yes,Yes
+915,5/4/26,22:27:23,Off-Campus,23.98,Mexican,38,No,No
+916,5/5/26,12:07:57,Grad Student,31.29,Burgers,36,No,Yes
+917,5/5/26,17:21:26,Off-Campus,25.71,Asian,25,No,
+918,5/5/26,17:29:51,Greek Life,58.18,Indian,22,Yes,No
+919,5/6/26,15:49:27,Dorm,19.25,Burgers,36,No,No
+920,5/6/26,19:33:10,Greek Life,51.92,Salads,31,No,No
+921,5/6/26,19:51:37,Off-Campus,26.48,Burgers,39,No,Yes
+922,5/6/26,22:37:26,Dorm,15.73,Mexican,43,No,Yes
+923,5/7/26,12:43:18,Grad Student,31.77,Asian,41,No,Yes
+924,5/7/26,18:38:24,Off-Campus,21.72,Burgers,35,No,Yes
+925,5/7/26,19:12:35,Dorm,21.09,Pizza,45,Yes,Yes
+926,5/8/26,11:08:06,Dorm,26.94,Mediterranean,29,Yes,
+927,5/8/26,17:22:04,Greek Life,72.41,Mexican,27,Yes,No
+928,5/8/26,20:12:39,Greek Life,43.12,Salads,20,No,No
+929,5/8/26,20:33:36,Grad Student,32.13,Burgers,17,Yes,Yes
+930,5/9/26,15:41:59,Grad Student,32.29,Mediterranean,33,Yes,Yes
+931,5/9/26,17:28:53,Off-Campus,25.43,Mexican,22,No,
+932,5/9/26,18:30:09,Grad Student,26.09,Pizza,25,No,No
+933,5/9/26,19:55:45,Dorm,13.52,Pizza,32,No,Yes
+934,5/10/26,11:38:17,Grad Student,21.97,Asian,28,No,No
+935,5/10/26,14:03:17,Grad Student,34.21,Pizza,25,No,Yes
+936,5/10/26,14:03:31,Dorm,16.36,Mexican,37,Yes,Yes
+937,5/10/26,17:05:51,Grad Student,31.58,Pizza,27,No,
+938,5/10/26,21:44:31,Grad Student,25.42,Asian,24,No,No
+939,5/11/26,12:10:04,Dorm,17.2,Pizza,37,Yes,Yes
+940,5/11/26,13:50:20,Dorm,22.65,Burgers,25,No,Yes
+941,5/11/26,15:45:29,Grad Student,22.39,Pizza,19,Yes,Yes
+942,5/11/26,18:21:56,Dorm,18.23,Asian,26,No,No
+943,5/11/26,18:22:15,Dorm,23.91,Burgers,35,No,Yes
+944,5/12/26,11:12:58,Greek Life,73.44,Breakfast,27,No,No
+945,5/12/26,16:18:17,Dorm,20.57,Indian,26,No,Yes
+946,5/12/26,17:10:33,Greek Life,55.57,Pizza,14,Yes,
+947,5/12/26,18:17:06,Dorm,21.39,Salads,34,No,Yes
+948,5/12/26,18:58:07,Greek Life,67.36,Indian,32,No,Yes
+949,5/12/26,20:02:57,Dorm,16.42,Pizza,20,No,No
+950,5/12/26,21:25:06,Grad Student,28.53,Pizza,30,No,
+951,5/13/26,22:51:10,Off-Campus,21.3,Pizza,31,No,Yes
+952,5/14/26,10:13:03,Grad Student,30.36,Salads,31,No,Yes
+953,5/14/26,10:17:05,Off-Campus,7.32,Pizza,27,Yes,Yes
+954,5/14/26,10:17:09,Dorm,30.29,Pizza,42,No,Yes
+955,5/14/26,11:09:50,Greek Life,41.43,Indian,39,No,No
+956,5/14/26,12:29:07,Grad Student,29.04,Asian,30,No,No
+957,5/14/26,12:32:27,Dorm,16.51,Burgers,30,Yes,No
+958,5/14/26,15:50:41,Dorm,16.75,Pizza,25,No,
+959,5/14/26,19:08:51,Off-Campus,31.59,Asian,25,No,No
+960,5/14/26,19:10:12,Greek Life,49.69,Mexican,36,No,No
+961,5/15/26,12:19:45,Dorm,15.27,Mexican,37,No,No
+962,5/15/26,16:40:53,Off-Campus,24.04,Pizza,31,No,No
+963,5/15/26,17:19:25,Greek Life,49.39,Burgers,30,No,No
+964,5/15/26,19:39:35,Off-Campus,18.82,Burgers,25,No,
+965,5/15/26,19:49:35,Greek Life,52.37,Mexican,40,Yes,No
+966,5/15/26,19:52:20,Grad Student,23.14,Asian,23,No,No
+967,5/15/26,20:26:26,Off-Campus,10.29,Pizza,34,No,
+968,5/15/26,20:55:04,Off-Campus,18.63,Mexican,28,Yes,Yes
+969,5/16/26,10:15:51,Dorm,16.07,Burgers,24,No,No
+970,5/16/26,11:09:49,Grad Student,36.05,Breakfast,24,No,
+971,5/16/26,11:42:13,Dorm,13.65,Asian,31,No,No
+972,5/16/26,12:05:19,Greek Life,68.25,Burgers,30,No,No
+973,5/16/26,13:06:37,Dorm,11.33,Burgers,30,No,
+974,5/16/26,17:18:10,Off-Campus,24.23,Indian,36,Yes,No
+975,5/16/26,18:07:04,Dorm,24.12,Pizza,30,Yes,No
+976,5/16/26,20:19:44,Off-Campus,26.8,Mexican,29,No,No
+977,5/16/26,20:55:15,Dorm,16.65,Pizza,30,No,Yes
+978,5/17/26,12:53:27,Off-Campus,16.64,Mexican,17,No,No
+979,5/17/26,13:31:08,Off-Campus,22.24,Indian,40,No,No
+980,5/17/26,14:09:26,Dorm,22.09,Pizza,22,No,No
+981,5/17/26,17:27:50,Dorm,6.65,Salads,35,Yes,No
+982,5/18/26,16:49:51,Dorm,19.73,Mexican,18,Yes,No
+983,5/19/26,17:14:24,Grad Student,37.32,Asian,23,No,No
+984,5/19/26,21:29:59,Off-Campus,19.04,Burgers,28,No,
+985,5/20/26,10:51:55,Dorm,15.21,Mexican,22,No,No
+986,5/20/26,12:36:30,Dorm,14.72,Pizza,17,No,No
+987,5/20/26,15:17:44,Dorm,19.18,Asian,33,Yes,No
+988,5/20/26,17:42:04,Dorm,27.42,Pizza,38,No,No
+989,5/20/26,20:12:04,Grad Student,29.27,Asian,34,No,Yes
+990,5/20/26,21:40:28,Off-Campus,11.95,Mexican,30,No,No
+991,5/21/26,13:10:32,Off-Campus,12.97,Mexican,29,No,No
+992,5/21/26,16:00:58,Dorm,15.68,Breakfast,31,Yes,No
+993,5/21/26,21:20:13,Greek Life,59.28,Pizza,31,No,No
+994,5/22/26,13:03:47,Greek Life,61.7,Mexican,19,Yes,
+995,5/22/26,16:17:25,Dorm,24.38,Mexican,37,Yes,No
+996,5/22/26,17:42:19,Grad Student,41.65,Indian,32,No,Yes
+997,5/22/26,18:44:20,Grad Student,22.17,Mediterranean,25,No,
+998,5/22/26,20:04:58,Off-Campus,24.06,Breakfast,23,No,No
+999,5/22/26,20:09:40,Grad Student,33.83,Salads,31,Yes,No
+1000,5/23/26,13:27:35,Off-Campus,24.48,Indian,36,No,Yes
+1001,5/23/26,17:11:41,Dorm,21.82,Asian,38,No,Yes
+1002,5/23/26,17:35:50,Grad Student,33.66,Mediterranean,27,No,No
+1003,5/24/26,10:38:53,Dorm,24.11,Asian,35,No,Yes
+1004,5/24/26,11:04:03,Dorm,19.99,Pizza,33,No,Yes
+1005,5/24/26,11:42:06,Dorm,11.21,Burgers,30,Yes,No
+1006,5/24/26,11:57:29,Greek Life,58.11,Mediterranean,32,No,No
+1007,5/24/26,16:46:20,Greek Life,82.46,Breakfast,31,No,No
+1008,5/25/26,11:06:19,Grad Student,32.1,Mexican,24,No,No
+1009,5/25/26,14:34:38,Dorm,22.35,Mediterranean,22,No,
+1010,5/26/26,17:59:44,Off-Campus,23.62,Salads,26,Yes,Yes
+1011,5/27/26,14:15:44,Grad Student,18.93,Indian,34,Yes,Yes
+1012,5/27/26,22:31:13,Dorm,19.45,Mexican,34,No,Yes
+1013,5/28/26,18:05:45,Dorm,16.07,Pizza,53,No,
+1014,5/28/26,19:25:39,Grad Student,40.15,Pizza,34,No,Yes
+1015,5/28/26,20:15:13,Dorm,18.72,Pizza,28,No,Yes
+1016,5/29/26,20:17:05,Dorm,18.7,Breakfast,34,Yes,Yes
+1017,5/30/26,18:24:50,Dorm,21.43,Pizza,25,No,No
+1018,5/30/26,18:29:56,Dorm,17.39,Breakfast,24,No,No
+1019,5/30/26,18:37:32,Dorm,13.62,Indian,37,No,
+1020,5/30/26,20:23:32,Greek Life,73.6,Asian,16,No,Yes
+1021,5/30/26,20:47:19,Dorm,22.13,Pizza,21,No,Yes
+1022,5/31/26,12:27:21,Grad Student,48.79,Indian,32,Yes,Yes
+1023,5/31/26,13:35:41,Grad Student,26.82,Mexican,41,No,Yes
+1024,5/31/26,17:44:06,Dorm,17.08,Indian,28,No,
+1025,5/31/26,18:02:51,Dorm,18.29,Salads,31,No,Yes
+1026,5/31/26,21:16:58,Grad Student,23.69,Asian,17,No,Yes
+1027,5/31/26,22:12:53,Off-Campus,23.48,Asian,43,No,No
+1028,5/31/26,22:42:07,Greek Life,48.18,Mexican,29,No,No
+1029,6/1/26,12:33:12,Off-Campus,22.31,Pizza,30,No,No
+1030,6/1/26,17:08:32,Grad Student,29.59,Mexican,23,No,Yes
+1031,6/1/26,17:50:26,Dorm,13.01,Asian,25,No,Yes
+1032,6/1/26,19:07:21,Greek Life,23.69,Pizza,33,No,
+1033,6/1/26,19:40:02,Grad Student,21.57,Pizza,26,No,Yes
+1034,6/2/26,19:34:12,Dorm,23.55,Burgers,29,No,Yes
+1035,6/2/26,20:25:02,Off-Campus,25.8,Burgers,30,Yes,Yes
+1036,6/3/26,14:46:04,Grad Student,23.12,Asian,37,No,No
+1037,6/3/26,19:27:25,Greek Life,75.12,Burgers,32,No,No
+1038,6/4/26,12:28:14,Dorm,17.79,Breakfast,26,No,No
+1039,6/4/26,12:38:10,Grad Student,36.09,Indian,34,No,
+1040,6/4/26,16:16:19,Grad Student,20.49,Salads,24,No,
+1041,6/4/26,18:30:08,Dorm,11.11,Asian,31,No,Yes
+1042,6/5/26,11:17:11,Dorm,14.83,Salads,33,No,Yes
+1043,6/5/26,13:53:32,Off-Campus,18.04,Indian,28,No,No
+1044,6/5/26,13:56:46,Dorm,16.33,Mexican,38,No,
+1045,6/6/26,10:29:47,Grad Student,32.16,Indian,30,Yes,Yes
+1046,6/6/26,14:20:37,Greek Life,44.31,Pizza,29,Yes,No
+1047,6/6/26,17:11:15,Dorm,18.02,Mediterranean,24,Yes,No
+1048,6/6/26,20:35:43,Dorm,12.55,Asian,33,No,Yes
+1049,6/7/26,13:36:30,Dorm,11.6,Pizza,35,No,Yes
+1050,6/7/26,15:17:47,Grad Student,25.32,Mexican,26,Yes,Yes
+1051,6/7/26,17:26:44,Grad Student,26.44,Mediterranean,37,No,No
+1052,6/7/26,22:00:10,Greek Life,52.81,Mexican,34,No,Yes
+1053,6/8/26,18:47:48,Greek Life,45.23,Asian,24,Yes,No
+1054,6/8/26,20:36:06,Grad Student,23.08,Salads,25,No,
+1055,6/9/26,16:13:48,Greek Life,65.02,Mediterranean,32,No,No
+1056,6/9/26,20:35:28,Off-Campus,9.2,Mexican,31,No,Yes
+1057,6/9/26,21:04:32,Off-Campus,16.52,Asian,18,Yes,No
+1058,6/10/26,12:37:38,Dorm,5,Pizza,15,No,Yes
+1059,6/10/26,13:32:35,Off-Campus,22.28,Pizza,19,No,No
+1060,6/10/26,13:49:44,Dorm,15.06,Pizza,36,No,Yes
+1061,6/10/26,13:56:05,Off-Campus,27.4,Mediterranean,26,Yes,
+1062,6/10/26,15:37:46,Dorm,12.84,Burgers,39,Yes,No
+1063,6/10/26,15:42:31,Dorm,8.67,Mexican,31,No,Yes
+1064,6/10/26,17:36:33,Dorm,19.73,Indian,24,No,Yes
+1065,6/10/26,19:33:20,Dorm,11.75,Mexican,26,Yes,Yes
+1066,6/10/26,19:53:16,Dorm,17.81,Pizza,24,Yes,
+1067,6/11/26,13:01:46,Off-Campus,22.84,Salads,31,No,No
+1068,6/11/26,14:44:15,Dorm,5,Burgers,36,Yes,Yes
+1069,6/11/26,15:07:50,Grad Student,30.18,Salads,37,No,
+1070,6/11/26,17:19:28,Off-Campus,12.5,Pizza,35,Yes,No
+1071,6/11/26,21:27:06,Off-Campus,26.1,Burgers,25,No,No
+1072,6/12/26,13:43:23,Grad Student,26.91,Asian,36,No,Yes
+1073,6/12/26,16:26:04,Dorm,9.23,Pizza,19,No,Yes
+1074,6/12/26,21:10:26,Dorm,10.97,Breakfast,31,Yes,Yes
+1075,6/12/26,22:46:27,Dorm,16.3,Breakfast,39,No,Yes
+1076,6/13/26,11:25:49,Greek Life,41.44,Mediterranean,35,No,No
+1077,6/13/26,13:05:40,Grad Student,8,Pizza,32,No,Yes
+1078,6/13/26,20:02:16,Dorm,19.55,Pizza,28,No,No
+1079,6/13/26,21:08:31,Off-Campus,19.31,Asian,34,No,Yes
+1080,6/14/26,11:04:08,Dorm,9.5,Burgers,29,No,No
+1081,6/14/26,12:16:43,Greek Life,41.07,Asian,36,No,Yes
+1082,6/14/26,13:15:00,Grad Student,28.37,Indian,30,Yes,No
+1083,6/15/26,15:18:48,Grad Student,23.27,Burgers,31,No,No
+1084,6/15/26,17:09:39,Off-Campus,11.98,Mexican,25,No,No
+1085,6/16/26,10:40:29,Off-Campus,12.35,Indian,30,No,Yes
+1086,6/16/26,12:11:09,Off-Campus,6,Pizza,34,No,Yes
+1087,6/16/26,12:47:21,Dorm,15.62,Mexican,28,No,Yes
+1088,6/16/26,20:50:26,Grad Student,28.67,Breakfast,43,No,No
+1089,6/17/26,11:31:46,Off-Campus,14.21,Mexican,34,Yes,No
+1090,6/17/26,12:05:11,Greek Life,36.97,Pizza,32,No,No
+1091,6/17/26,17:04:20,Off-Campus,16.04,Breakfast,33,No,Yes
+1092,6/18/26,11:41:39,Dorm,14.68,Mexican,24,No,Yes
+1093,6/18/26,12:20:22,Grad Student,28.77,Indian,26,No,Yes
+1094,6/18/26,16:31:20,Dorm,18.19,Asian,29,No,No
+1095,6/19/26,13:10:59,Grad Student,24.05,Mediterranean,39,No,No
+1096,6/19/26,20:13:10,Off-Campus,21.63,Burgers,30,No,Yes
+1097,6/20/26,20:20:17,Off-Campus,20.22,Indian,39,No,No
+1098,6/21/26,14:26:03,Grad Student,24.5,Indian,29,No,Yes
+1099,6/21/26,18:08:37,Dorm,7.32,Mexican,42,Yes,No
+1100,6/21/26,19:39:01,Grad Student,28.13,Indian,32,No,
+1101,6/22/26,12:50:18,Off-Campus,16.64,Asian,33,No,No
+1102,6/22/26,16:01:14,Dorm,17.12,Pizza,27,No,Yes
+1103,6/22/26,16:55:25,Dorm,15.23,Burgers,29,No,No
+1104,6/22/26,17:05:19,Dorm,15.66,Burgers,26,No,No
+1105,6/22/26,17:19:27,Grad Student,26.46,Mediterranean,40,No,Yes
+1106,6/22/26,17:59:56,Dorm,16.04,Breakfast,46,Yes,Yes
+1107,6/22/26,20:37:20,Dorm,21.91,Pizza,33,No,Yes
+1108,6/23/26,12:53:51,Off-Campus,22.45,Mexican,23,Yes,Yes
+1109,6/23/26,17:39:18,Dorm,14.16,Asian,20,No,No
+1110,6/23/26,19:30:29,Off-Campus,19.1,Mediterranean,36,No,Yes
+1111,6/23/26,21:28:56,Dorm,11.8,Indian,32,No,Yes
+1112,6/24/26,10:33:00,Greek Life,57.35,Indian,27,No,
+1113,6/24/26,12:27:57,Dorm,13.14,Mexican,48,Yes,No
+1114,6/24/26,20:12:53,Dorm,11.93,Burgers,26,No,
+1115,6/25/26,13:29:37,Grad Student,20.36,Asian,27,No,Yes
+1116,6/25/26,19:36:25,Greek Life,55.33,Burgers,31,Yes,No
+1117,6/25/26,20:22:19,Grad Student,30.23,Pizza,25,No,Yes
+1118,6/26/26,12:08:14,Dorm,13.27,Mexican,27,Yes,
+1119,6/26/26,12:46:59,Off-Campus,13.68,Indian,18,No,No
+1120,6/26/26,19:13:24,Off-Campus,18.63,Mediterranean,28,No,Yes
+1121,6/27/26,11:11:18,Grad Student,26.56,Pizza,38,No,No
+1122,6/27/26,15:13:18,Dorm,20.47,Mediterranean,27,No,Yes
+1123,6/27/26,18:02:53,Grad Student,23.5,Mediterranean,28,No,No
+1124,6/28/26,10:37:15,Dorm,18.95,Indian,34,No,No
+1125,6/28/26,16:45:02,Off-Campus,14.26,Pizza,26,No,Yes
+1126,6/29/26,13:23:43,Dorm,12.4,Burgers,24,No,No
+1127,6/29/26,15:26:28,Greek Life,37.93,Pizza,39,No,Yes
+1128,6/29/26,18:40:51,Dorm,12.56,Indian,29,No,
+1129,6/29/26,18:55:54,Dorm,18.18,Indian,35,Yes,Yes
+1130,6/30/26,10:36:32,Dorm,21.35,Mediterranean,30,No,No
+1131,6/30/26,13:04:24,Off-Campus,18.58,Mexican,31,Yes,No
+1132,6/30/26,19:12:32,Dorm,17.79,Asian,20,Yes,Yes
